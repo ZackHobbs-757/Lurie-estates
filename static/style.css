@@ -449,3 +449,51 @@ body > footer { border-top: 1px solid var(--le-border); background: #111316 !imp
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* Collection browsing and hero refinements */
+.navbar-brand .nav-logo, .navbar-brand .nav-logo-text { mix-blend-mode: screen; }
+.hero-glass h1 { font-family: "Times New Roman", Times, serif; font-weight: 500; letter-spacing: -.025em; }
+header.parallax-section .bg-layer { filter: brightness(.88); background-position: center 54%; }
+.hero-glass { background: rgba(18,21,26,.60); }
+.hero-photo-credit { position: absolute; z-index: 2; bottom: .65rem; right: 1rem; color: #eee; font-size: .67rem; text-align: right; background: #15171ab8; border-radius: .5rem; padding: .35rem .5rem; }
+.hero-photo-credit a { color: #eee; text-decoration: underline; }
+.property-filters { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .55rem; margin: 1.5rem auto .7rem; }
+.property-filter { min-height: 44px; border: 1px solid rgba(255,255,255,.18); background: rgba(255,255,255,.06); color: var(--le-text); padding: .6rem 1rem; border-radius: 999px; font-weight: 600; font-size: .9rem; }
+.property-filter:hover { border-color: var(--le-gold); color: var(--le-gold); }
+.property-filter.is-active { background: var(--le-gold); color: #181715; border-color: var(--le-gold); }
+.property-filter-status { text-align: center; color: var(--le-muted); margin-bottom: 1.5rem; font-size: .88rem; }
+.property-column[hidden] { display: none !important; }
+.property-inquiry { display: inline-block; align-self: flex-start; font-size: .88rem; color: var(--le-gold); text-decoration: underline; text-underline-offset: .2em; }
+@media (max-width: 767px) {
+  .property-filters { gap: .4rem; }
+  .property-filter { padding: .5rem .78rem; font-size: .83rem; }
+  .hero-photo-credit { font-size: .58rem; bottom: .4rem; right: .5rem; }
+}
+
+/* Fast property comparisons and local planning */
+.propertycard { position: relative; }
+.favorite-tag { position: absolute; z-index: 1; top: .75rem; left: .75rem; border-radius: 999px; padding: .45rem .75rem; background: var(--le-gold); color: #1b1a16; font-size: .78rem; font-weight: 750; box-shadow: 0 6px 20px #0006; }
+.featured-property { border-color: rgba(243,221,146,.48); }
+.property-facts { display: flex; flex-wrap: wrap; gap: .4rem; }
+.property-facts span { color: var(--le-text); font-size: .76rem; border: 1px solid rgba(255,255,255,.12); border-radius: 999px; padding: .3rem .55rem; background: #ffffff08; }
+.section-intro { max-width: 650px; margin: 0 auto 1.8rem; }
+.section-intro h2 { margin: .7rem 0 .6rem; font-size: clamp(1.95rem,4vw,3.1rem); }
+.section-intro p { color: var(--le-muted); }
+.guide-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem; }
+.guide-card, .faq-list details { border: 1px solid var(--le-border); border-radius: 20px; background: linear-gradient(145deg,#ffffff10,#ffffff04),#1d2024; padding: clamp(1.1rem,2vw,1.7rem); box-shadow: 0 10px 25px #0002; }
+.guide-card { display: flex; flex-direction: column; }
+.guide-kicker { text-transform: uppercase; letter-spacing: .1em; font-weight: 650; color: var(--le-gold); font-size: .73rem; }
+.guide-card h3 { color: var(--le-text); margin: .55rem 0 .7rem; font-size: 1.4rem; }
+.guide-card p, .guide-card li, .faq-list details p { color: var(--le-muted); line-height: 1.6; }
+.guide-card ul { padding-left: 1.15rem; }
+.guide-card li { margin-bottom: .5rem; }
+.guide-action { align-self: flex-start; margin-top: auto; font-weight: 650; text-underline-offset: .2em; line-height: 1.45; }
+.guide-note { text-align: center; color: var(--le-muted); font-size: .8rem; margin: 1rem auto 0; line-height: 1.6; }
+.faq-list { max-width: 850px; margin: 0 auto; display: grid; gap: .7rem; }
+.faq-list details { padding: 0; }
+.faq-list summary { padding: 1.05rem 3rem 1.05rem 1.25rem; display: list-item; cursor: pointer; font-weight: 650; color: var(--le-text); }
+.faq-list summary::marker { color: var(--le-gold); }
+.faq-list details[open] summary { color: var(--le-gold); }
+.faq-list details p { margin: 0; padding: 0 1.25rem 1.15rem; }
+@media(max-width:991px) { .guide-grid { grid-template-columns: 1fr; } .nav-logo-text { max-height: 29px; } }
+@media(max-width:767px) { .nav-logo-text { max-height: 23px; } }
