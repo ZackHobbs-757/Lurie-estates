@@ -451,7 +451,11 @@ body > footer { border-top: 1px solid var(--le-border); background: #111316 !imp
 }
 
 /* Collection browsing and hero refinements */
-.navbar-brand .nav-logo, .navbar-brand .nav-logo-text { mix-blend-mode: screen; }
+.navbar-brand .nav-logo, .navbar-brand .nav-logo-text {
+  /* Keep the original metallic gold artwork; remove its opaque black matte. */
+  filter: url("logo-filter.svg#remove-black");
+  mix-blend-mode: normal;
+}
 .hero-glass h1 { font-family: "Times New Roman", Times, serif; font-weight: 500; letter-spacing: -.025em; }
 header.parallax-section .bg-layer { filter: brightness(.88); background-position: center 54%; }
 .hero-glass { background: rgba(18,21,26,.60); }
