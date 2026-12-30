@@ -77,12 +77,12 @@
   <!-- Hero Section -->
   <header class="parallax-section">
     <div class="bg-layer" style="background-image: url('static/red_snapper\ \(1\).PNG');"></div>
-    </div>
     <div
       class="container position-relative h-100 d-flex flex-column justify-content-center align-items-center text-white"
     >
     <div class="content text-center">
-        <div class="bg-main p-5 rounded">
+        <div class="hero-glass">
+            <span class="section-eyebrow">Thoughtful stays across Texas</span>
             <h1 class="display-4">Welcome to Lurie Estates</h1>
             <p class="lead">Find your perfect rental property with us</p>
             <a href="#properties" class="btn btn-outline-primary">Explore Properties</a>
@@ -182,29 +182,64 @@
   </div>  <!-- ✅ Row closes AFTER all cards -->
 </section> <!-- ✅ Section closes last -->
 
-  <!-- Reviews Section with Parallax Background -->
-  <section id="reviews" class="parallax-section">
-    <div class="bg-layer" style="background-image: url('static/red_snapper\ \(2\).PNG');"></div>
-    <div
-      class="container position-relative h-100 d-flex flex-column justify-content-center align-items-center text-white"
-    >
-      <div class="p-4 rounded" style="background-color: rgba(0, 0, 0, 0.7);">
-          <h2>What Our Clients Say</h2>
-          <p class="lead">
-            "Our family had a wonderful stay! Impeccably clean, excellent space, and conveniently located near a supermarket and beach access. Alejandro was responsive and attentive to our every need during our stay. We had such a lovely and up-close view of the New Year’s Day firework show as well."
-          </p>
-          <p class="lead">
-              - Airbnb User
-          </p>
-        </br>
-          <p class="lead">
-              "From the moment we got there it was so easy to check in, Beautiful, clean, spacious, beautiful patios, we were so comfortable and I definitely highly recommend it. Will stay there again, great host!!!!"
-          </p>
-          <p class="lead">
-              - Airbnb User
-          </p>
-        </br>
-      </div>      
+  <!-- Guest Reviews -->
+  <section id="reviews" class="reviews-section" aria-labelledby="reviews-heading">
+    <div class="container">
+      <div class="reviews-heading">
+        <span class="section-eyebrow">Guest experiences</span>
+        <h2 id="reviews-heading">What Our Clients Say</h2>
+        <p>Selected five-star guest reviews from our homes in South Padre Island and Dallas.</p>
+      </div>
+      <div class="rating-panel">
+        <div class="rating-main"><span class="rating-star" aria-hidden="true">★</span><strong>4.92<small> / 5</small></strong><span>Airbnb host rating</span></div>
+        <div class="rating-stat"><strong>234</strong><span>Guest reviews</span></div>
+        <div class="rating-stat"><strong>Superhost</strong><span>4 years hosting</span></div>
+        <a class="btn btn-outline-primary" href="https://www.airbnb.com/users/profile/1470129136766482432?previous_page_name=PdpHomeMarketplace" target="_blank" rel="noopener noreferrer">View Airbnb profile ↗</a>
+        <p class="rating-date">Airbnb host rating and status as of December 30, 2026.</p>
+      </div>
+      <div class="review-grid">
+          <article class="review-card">
+            <div class="review-topline"><span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span><span class="review-location">South Padre Island</span></div>
+            <blockquote><p>&ldquo;Our family had a wonderful stay! Impeccably clean, excellent space, and conveniently located near a supermarket and beach access. Alejandro was responsive and attentive to our every need during our stay. We had such a lovely and up-close view of the New Year’s Day firework show as well.&rdquo;</p><footer><a href="https://www.airbnb.com/rooms/681054015649113977" target="_blank" rel="noopener noreferrer">- Airbnb User</a></footer></blockquote>
+          </article>
+          <article class="review-card">
+            <div class="review-topline"><span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span><span class="review-location">South Padre Island</span></div>
+            <blockquote><p>&ldquo;From the moment we got there it was so easy to check in, Beautiful, clean, spacious, beautiful patios, we were so comfortable and I definitely highly recommend it. Will stay there again, great host!!!!&rdquo;</p><footer><a href="https://www.airbnb.com/rooms/681054015649113977" target="_blank" rel="noopener noreferrer">- Airbnb User</a></footer></blockquote>
+          </article>
+          <article class="review-card">
+            <div class="review-topline"><span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span><span class="review-location">South Padre Island</span></div>
+            <blockquote><p>&ldquo;Beautiful space in a great location. Super clean and well thought out amenities. Cute beach theme inside and out with a unique observation deck with views of the entire island. Great host with great communication. Thanks for a great stay on SPI Alejandro!&rdquo;</p><footer><a href="https://www.airbnb.com/rooms/681054015649113977" target="_blank" rel="noopener noreferrer">- Airbnb User</a></footer></blockquote>
+          </article>
+          <article class="review-card">
+            <div class="review-topline"><span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span><span class="review-location">South Padre Island</span></div>
+            <blockquote><p>&ldquo;amazing place to stay at south Padre island. very nice house, nice kitchen and living room, great bedrooms, nice back yard and porch to relax at&rdquo;</p><footer><a href="https://www.airbnb.com/rooms/681054015649113977" target="_blank" rel="noopener noreferrer">- Airbnb User</a></footer></blockquote>
+          </article>
+          <article class="review-card">
+            <div class="review-topline"><span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span><span class="review-location">South Padre Island</span></div>
+            <blockquote><p>&ldquo;Beautiful space, VERY well-appointed kitchen, comfortable beds, couch, chairs, and made for one of the BEST holidays yet! The island conveniences couldn't be any closer, and the views from the roof deck of both bay and gulf are just gorgeous.&rdquo;</p><footer><a href="https://www.airbnb.com/rooms/681054015649113977" target="_blank" rel="noopener noreferrer">- Airbnb User</a></footer></blockquote>
+          </article>
+          <article class="review-card">
+            <div class="review-topline"><span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span><span class="review-location">South Padre Island</span></div>
+            <blockquote><p>&ldquo;We were very pleased with the home. Beautiful, spacious well furnished and a fully stocked kitchen made it easy to cook meals. We would love to stay there again in the future.&rdquo;</p><footer><a href="https://www.airbnb.com/rooms/681054015649113977" target="_blank" rel="noopener noreferrer">- Airbnb User</a></footer></blockquote>
+          </article>
+          <article class="review-card">
+            <div class="review-topline"><span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span><span class="review-location">South Padre Island</span></div>
+            <blockquote><p>&ldquo;This place was amazing! It was perfect walking distance to both the beach and night life!&rdquo;<span class="visually-hidden"> (excerpt)</span></p><footer><a href="https://www.airbnb.com/rooms/681054015649113977" target="_blank" rel="noopener noreferrer">- Airbnb User</a></footer></blockquote>
+          </article>
+          <article class="review-card">
+            <div class="review-topline"><span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span><span class="review-location">South Padre Island</span></div>
+            <blockquote><p>&ldquo;Super clean and very pretty!&rdquo;<span class="visually-hidden"> (excerpt)</span></p><footer><a href="https://www.airbnb.com/rooms/681054015649113977" target="_blank" rel="noopener noreferrer">- Airbnb User</a></footer></blockquote>
+          </article>
+          <article class="review-card">
+            <div class="review-topline"><span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span><span class="review-location">Dallas</span></div>
+            <blockquote><p>&ldquo;The property exceeded our expectations, and we would absolutely stay here again.&rdquo;<span class="visually-hidden"> (excerpt)</span></p><footer><a href="https://www.airbnb.com/rooms/1592443770248617200" target="_blank" rel="noopener noreferrer">- Airbnb User</a></footer></blockquote>
+          </article>
+          <article class="review-card">
+            <div class="review-topline"><span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span><span class="review-location">Dallas</span></div>
+            <blockquote><p>&ldquo;The home is beautiful and the patio/pool area was perfect for group events.&rdquo;<span class="visually-hidden"> (excerpt)</span></p><footer><a href="https://www.airbnb.com/rooms/1592443770248617200" target="_blank" rel="noopener noreferrer">- Airbnb User</a></footer></blockquote>
+          </article>
+      </div>
+      <p class="review-note">Selected reviews and excerpts. <a href="https://www.airbnb.com/rooms/681054015649113977" target="_blank" rel="noopener noreferrer">Read more South Padre reviews</a> or <a href="https://www.airbnb.com/rooms/1592443770248617200" target="_blank" rel="noopener noreferrer">Dallas reviews</a> on Airbnb.</p>
     </div>
   </section>
 
@@ -213,8 +248,7 @@
     <h2 class="text-center mb-5">Meet Our Team</h2>
     <div class="row">
       <div class="col-md-4 mb-4">
-        <div class="teamcard">
-          <img src="static\max_headshot.jpg" class="card-img-top" alt="Staff 1" />
+        <div class="teamcard teamcard--text-only">
           <div class="card-body text-center">
             <h5 class="card-title">Max Lurie</h5>
             <p class="card-text">Chief Executive Officer</p>
@@ -292,56 +326,14 @@
   ></script>
   <!-- Custom JS for Scroll Animations -->
   <script>
-    // Register ScrollTrigger with GSAP
-    gsap.registerPlugin(ScrollTrigger);
-
-    // Parallax effect for hero layers
-    gsap.to(".layer.layer1", {
-      scrollTrigger: {
-        trigger: ".hero",
-        start: "top top",
-        end: "bottom top",
-        scrub: true,
-      },
-      y: -100,
-      ease: "none",
-    });
-
-    gsap.to(".layer.layer2", {
-      scrollTrigger: {
-        trigger: ".hero",
-        start: "top top",
-        end: "bottom top",
-        scrub: true,
-      },
-      y: -200,
-      ease: "none",
-    });
-
-    // Animate section headings on scroll
-    gsap.utils.toArray("section").forEach((section) => {
-      gsap.from(section.querySelector("h2"), {
-        opacity: 0,
-        y: 20,
-        duration: 1,
-        scrollTrigger: {
-          trigger: section,
-          start: "top 80%",
-        },
+    // Keep content visible and respect reduced-motion preferences.
+    if (window.gsap && window.ScrollTrigger && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      gsap.registerPlugin(ScrollTrigger);
+      gsap.to("header.parallax-section .bg-layer", {
+        scrollTrigger: { trigger: "header.parallax-section", start: "top top", end: "bottom top", scrub: true },
+        y: 65, ease: "none"
       });
-    });
-
-    // Parallax effect for Reviews section background
-    gsap.to(".parallax-section .bg-layer", {
-      scrollTrigger: {
-        trigger: ".parallax-section",
-        start: "top bottom",
-        end: "bottom top",
-        scrub: true,
-      },
-      y: 100,
-      ease: "none",
-    });
+    }
   </script>
 </body>
 </html>
