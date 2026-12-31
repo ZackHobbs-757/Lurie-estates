@@ -368,7 +368,7 @@ header.parallax-section .bg-layer { filter: brightness(.71); height: 110%; }
 .propertycard .card-text, .teamcard .card-text { color: var(--le-muted); line-height: 1.55; }
 .propertycard .btn { margin-top: auto; align-self: flex-start; }
 .teamcard { height: 100%; display: flex; flex-direction: column; }
-.teamcard > img { width: 100%; aspect-ratio: 4/3; object-fit: cover; object-position: center 30%; }
+.teamcard > img { width: 100%; height: auto; aspect-ratio: 2/3; object-fit: contain; object-position: center; display: block; image-rendering: auto; }
 .teamcard .card-body { align-items: center; }
 .teamcard--text-only { min-height: 240px; justify-content: center; }
 .teamcard--text-only .card-body { flex-grow: 0; padding-block: 3rem; }
@@ -517,3 +517,20 @@ header.parallax-section .bg-layer { background-color: #15191c; }
 .faq-list details p { line-height: 1.75; }
 .faq-list details p a,.faq-closing a { color: var(--le-gold); }
 .faq-closing { color: var(--le-muted); text-align: center; margin: 1.35rem 0 0; line-height: 1.65; }
+
+/* Keep the full, original team photographs and make each card a profile link. */
+#staff .teamcard { position: relative; }
+#staff .teamcard:focus-within { outline: 2px solid var(--le-gold); outline-offset: 4px; }
+#staff .teamcard > img { flex-shrink: 0; }
+.team-profile { padding: clamp(1.5rem, 4vw, 3rem) 0; scroll-margin-top: 92px; }
+.team-profile-panel { max-width: 990px; margin: 0 auto; padding: clamp(1.5rem, 4vw, 3rem); background: linear-gradient(145deg, rgba(255,255,255,.07), rgba(255,255,255,.025)); border: 1px solid rgba(243,221,146,.17); border-radius: 28px; box-shadow: 0 22px 60px rgba(0,0,0,.22); display:grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: clamp(1.4rem, 4vw, 2.75rem); align-items: center; }
+.team-profile-portrait img { display:block; width:100%; height:auto; aspect-ratio:2/3; object-fit:contain; border-radius:18px; image-rendering:auto; }
+.team-profile-kicker { display:block; color:var(--le-gold); font-size:.75rem; letter-spacing:.17em; font-weight:700; text-transform:uppercase; margin-bottom:.65rem; }
+.team-profile-heading { margin-bottom:1.35rem; }
+.team-profile-heading h2 { font-family:"Times New Roman",Times,serif; color:var(--le-text); font-size:clamp(2.2rem,4.5vw,3.5rem); font-weight:400; line-height:1.06; margin:0; }
+.team-profile-role { color:var(--le-gold); font-size:clamp(1rem,2vw,1.2rem); letter-spacing:.025em; margin:.6rem 0 0; }
+.team-profile-copy p { line-height:1.8; font-size:1.03rem; color:var(--le-text); margin:0 0 1.05rem; }
+.team-profile-contact { display:inline-flex; gap:.75rem; align-items:center; color:var(--le-gold); text-decoration:none; font-weight:600; border-bottom:1px solid currentColor; padding-bottom:.2rem; }
+.team-profile-contact:hover,.team-profile-contact:focus-visible { color:var(--le-text); }
+@media(max-width:767px) { .team-profile-panel { grid-template-columns:1fr; align-items:start; } .team-profile-portrait { max-width:250px; width:100%; margin:0 auto; } }
+@media(max-width:575px) { .team-profile-panel { border-radius:22px; } }
