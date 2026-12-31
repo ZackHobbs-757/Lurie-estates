@@ -501,3 +501,19 @@ header.parallax-section .bg-layer { filter: brightness(.88); background-position
 .faq-list details p { margin: 0; padding: 0 1.25rem 1.15rem; }
 @media(max-width:991px) { .guide-grid { grid-template-columns: 1fr; } .nav-logo-text { max-height: 29px; } }
 @media(max-width:767px) { .nav-logo-text { max-height: 23px; } }
+
+/* Cinematic homepage motion: the existing South Padre photograph remains behind the video. */
+header.parallax-section .bg-layer { background-color: #15191c; }
+.hero-motion { position: absolute; width: 100%; height: 100%; inset: 0; object-fit: cover; object-position: center 48%; opacity: 0; transition: opacity .65s ease; pointer-events: none; }
+.hero-motion.is-ready { opacity: 1; }
+.hero-motion-toggle { position: absolute; bottom: .65rem; left: 1rem; z-index: 20; border-radius: 999px; min-height: 44px; padding: .55rem 1rem; border: 1px solid rgba(255,255,255,.45); background: rgba(16,18,21,.72); color: #fff; font-size: .8rem; font-weight: 600; backdrop-filter: blur(10px); }
+.hero-motion-toggle:hover,.hero-motion-toggle:focus-visible { color: var(--le-gold); border-color: var(--le-gold); }
+.hero-motion-toggle[hidden],#hero-video-credit[hidden] { display: none !important; }
+.hero-photo-credit { max-width: 62%; }
+@media (prefers-reduced-motion: reduce) { .hero-motion,.hero-motion-toggle { display: none !important; transition: none; } }
+@media(max-width: 575px) { .hero-motion-toggle { left: .5rem; bottom: .5rem; padding: .4rem .65rem; font-size: .7rem; } .hero-photo-credit { max-width: 58%; } }
+.faq-category { color: var(--le-gold); font-size: .82rem; text-transform: uppercase; letter-spacing: .13em; margin: 1.55rem .3rem .1rem; font-weight: 700; }
+.faq-category:first-child { margin-top: .3rem; }
+.faq-list details p { line-height: 1.75; }
+.faq-list details p a,.faq-closing a { color: var(--le-gold); }
+.faq-closing { color: var(--le-muted); text-align: center; margin: 1.35rem 0 0; line-height: 1.65; }

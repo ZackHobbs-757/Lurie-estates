@@ -78,7 +78,9 @@
   </nav>
   <!-- Hero Section -->
   <header class="parallax-section">
-    <div class="bg-layer" style="background-image: url('static/spi-sunset.webp');"></div>
+    <div class="bg-layer" style="background-image: url('static/spi-sunset.webp');">
+      <video id="hero-motion" class="hero-motion" data-src="static/texas-coast-loop.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    </div>
     <div
       class="container position-relative h-100 d-flex flex-column justify-content-center align-items-center text-white"
     >
@@ -91,7 +93,8 @@
         </div>
     </div>
     </div>
-    <div class="hero-photo-credit"><a href="https://commons.wikimedia.org/wiki/File:South_Padre_Island_Sunset_2024.jpg" target="_blank" rel="noopener noreferrer">South Padre Island Sunset 2024</a> · 8bit12man · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> (resized)</div>
+    <button id="hero-motion-toggle" type="button" class="hero-motion-toggle" hidden aria-pressed="false" aria-label="Pause background video">❚❚ <span>Pause video</span></button>
+    <div class="hero-photo-credit"><span id="hero-video-credit" hidden><a href="https://www.pexels.com/video/texas-beach-26890208/" target="_blank" rel="noopener noreferrer">Texas beach footage</a> · Roberto Lee Cortes / Pexels<br></span><a href="https://commons.wikimedia.org/wiki/File:South_Padre_Island_Sunset_2024.jpg" target="_blank" rel="noopener noreferrer">South Padre Island Sunset 2024</a> · 8bit12man · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> (resized)</div>
   </header>
 
 <!-- Rental Properties Section -->
@@ -238,18 +241,31 @@
   </section>
   <section id="faq" class="container faq-section" aria-labelledby="faq-heading">
     <div class="section-intro text-center">
-      <span class="section-eyebrow">Helpful before you book</span>
+      <span class="section-eyebrow">A little help planning your stay</span>
       <h2 id="faq-heading">Frequently Asked Questions</h2>
-      <p>Everything you need to find the right home for your trip.</p>
+      <p>From choosing the perfect home to settling in and exploring Texas, we're here to make your trip easy. If you have another question, just reach out. We'd love to help!</p>
     </div>
     <div class="faq-list">
-      <details><summary>How do I book a vacation rental?</summary><p>Choose a property above and select Check availability to open its Airbnb listing. Enter your travel dates and guest count to see the current price, availability and booking terms. Complete Airbnb bookings and payments through Airbnb.</p></details>
-      <details><summary>What are check-in and checkout times?</summary><p>Times and arrival instructions are set individually for each property. Check your listing and reservation details, and contact the host in Airbnb if you need to request an early arrival or late departure.</p></details>
-      <details><summary>Can I bring pets or additional guests?</summary><p>Pet rules, fees and occupancy limits vary by home. Review the listing's house rules, include every guest and any pets in your reservation, and ask the host before making exceptions.</p></details>
-      <details><summary>Which amenities are available?</summary><p>Each listing describes its own parking, kitchen facilities, pool or hot tub, Wi-Fi, beach supplies and other amenities. Check the specific listing before booking, as amenities vary by unit.</p></details>
-      <details><summary>What if I need to change or cancel my reservation?</summary><p>Review the cancellation policy shown for your reservation. If you booked through Airbnb, use your Airbnb trip details and message the host for assistance.</p></details>
-      <details><summary>How do I inquire about Carter Creek or a longer-term rental?</summary><p>View Carter Creek's rental details or <a href="contact.html">contact Lurie Estates</a> to ask about current availability, tours and lease terms.</p></details>
-      <details><summary>How do I reach the team?</summary><p>For an Airbnb booking, message Lurie Estates Rental Team through Airbnb. For general inquiries, visit our <a href="contact.html">contact page</a> or email <a href="mailto:max@lurieestates.com">max@lurieestates.com</a>.</p></details>
+      <h3 class="faq-category">Planning &amp; booking</h3>
+      <details><summary>How do I book a vacation rental?</summary><p>We're excited to have you! Start by exploring our homes above, then select <strong>Check availability</strong> on the property you like. That opens the home's Airbnb listing in a new tab, where you can choose your dates, enter the number of guests and view the current total, house rules and cancellation policy. Complete your booking and payment securely through Airbnb.</p></details>
+      <details><summary>Which property is right for my group?</summary><p>For a coastal escape, our South Padre Island homes are a great choice for families and friends looking to spend time by the beach. Red Snapper Side A and Oleander Side B are two of our personal favorites. Heading to Dallas? Take a look at Prospect Avenue near Lakewood and Lower Greenville. You can filter the homes by location and compare bedrooms, guest capacity and amenities before booking.</p></details>
+      <details><summary>Can I reserve both sides of a property for a larger group?</summary><p>Our South Padre Island homes include Side A and Side B options at Red Snapper, Oleander and Campeche. If you're traveling with multiple families or a larger group, booking both sides can be a convenient way to stay close while enjoying separate spaces. Each side has its own listing, so please check availability and guest limits for both, and message us on Airbnb if you'd like help coordinating.</p></details>
+      <details><summary>What is included in the price?</summary><p>Airbnb displays the pricing for your selected dates, including applicable fees and taxes before you confirm. Rates may change with the season, day of the week, length of stay or local events. The listing and checkout screen are the best places to see the full cost for your specific trip.</p></details>
+      <details><summary>Can I change or cancel my reservation?</summary><p>Plans change, and we understand! Please open your Airbnb trip details and review the cancellation policy for your particular reservation. You can request eligible changes or cancellations there. If you have questions about dates or the process, send us a message through Airbnb and we'll help where we can.</p></details>
+      <h3 class="faq-category">Arrival &amp; your stay</h3>
+      <details><summary>What are check-in and checkout times?</summary><p>Check-in and checkout times vary by home and are listed in your reservation details. Before traveling, make sure you've reviewed the arrival instructions for your property. If you hope to arrive early or leave a little later, please message us ahead of time so we can check whether the schedule allows it.</p></details>
+      <details><summary>How will I get into the property?</summary><p>Your confirmed reservation will include property-specific arrival and access instructions. We recommend reviewing them before you leave home and saving any directions you may need on the way. If something is unclear or you run into trouble at arrival, send the Lurie Estates Rental Team a message through Airbnb.</p></details>
+      <details><summary>Can I bring my pet or invite additional guests?</summary><p>We know pets can be part of the family, and we want everyone to have a comfortable stay. Pet policies, additional fees and maximum occupancy differ by home, so please read the listing's house rules before booking. Include your full guest count and any pets in the reservation, and confirm any exceptions with us in advance.</p></details>
+      <details><summary>What amenities can I expect?</summary><p>Each home has its own personality and amenities. Several island homes feature beautiful outdoor spaces, barbecue areas, private pools or hot tubs, while our Dallas property offers a resort-style backyard. Please check the specific listing for kitchen equipment, Wi-Fi, parking, pool or spa details, beach supplies and anything else that's important to your stay.</p></details>
+      <details><summary>Is parking available?</summary><p>Parking arrangements and vehicle limits vary by property. Check the listing and arrival instructions for where to park and whether any street parking restrictions apply. If you're bringing multiple vehicles, a trailer or a golf cart, feel free to ask us about the best arrangement before your trip.</p></details>
+      <details><summary>What should I bring for a beach vacation?</summary><p>Think sunscreen, swimwear, sunglasses, sandals, a reusable water bottle and a light layer for breezy evenings. Check your home's listing for beach towels, chairs and other supplies, since available items vary. Our island homes are conveniently located for exploring the shore, restaurants and local shops, so you won't need to fit everything into your suitcase.</p></details>
+      <details><summary>What if I need something during my stay?</summary><p>We want you to feel at home. If you have a question about the property, an appliance, access instructions or maintenance, message the Lurie Estates Rental Team through your Airbnb reservation and tell us which home you're staying in. Sharing a photo when helpful makes it easier for our team to understand the issue. For an immediate safety emergency, call 911.</p></details>
+      <h3 class="faq-category">Exploring Texas &amp; longer stays</h3>
+      <details><summary>What is there to do near the homes?</summary><p>South Padre Island is ideal for beach days, seafood, dolphin tours and sunset views. Dallas offers great dining, museums, parks and neighborhoods to explore, while Bryan-College Station has a lively university community. Take a look at our <a href="#guides">area guides</a> for a few ideas to get your trip started.</p></details>
+      <details><summary>What if the weather changes our plans?</summary><p>Texas weather can change quickly, especially along the coast. Keep an eye on local weather and beach conditions, follow official advisories and avoid entering the water when conditions aren't safe. If severe weather affects your travel plans or reservation, contact us through Airbnb and check the applicable cancellation policies.</p></details>
+      <details><summary>How do I inquire about Carter Creek or a longer-term rental?</summary><p>Carter Creek is our Bryan-College Station rental, conveniently located near Texas A&amp;M University and Tanglewood Community Park. If you're interested in a longer stay, please <a href="contact.html">contact our team</a> with your desired move-in date, anticipated lease length and any questions. We'll help you learn more about current availability, tours and lease terms.</p></details>
+      <details><summary>How do I get in touch before booking?</summary><p>We'd love to hear from you! If you have questions about a particular vacation rental, open its Airbnb listing and message the Lurie Estates Rental Team so we can answer with the right property details. For general inquiries, you can use our <a href="contact.html">contact page</a> or email <a href="mailto:max@lurieestates.com">max@lurieestates.com</a>.</p></details>
+      <p class="faq-closing">Still have questions? <a href="contact.html">Get in touch with us</a>. We're happy to help you find the right place to stay.</p>
     </div>
   </section>
 
@@ -430,6 +446,55 @@
         });
         status.textContent = filter === 'all' ? 'Showing all ' + count + ' properties' : 'Showing ' + count + (count === 1 ? ' property' : ' properties') + ' in ' + button.textContent.trim();
       }));
+    })();
+  </script>
+  <script>
+    (() => {
+      const video = document.getElementById('hero-motion');
+      const toggle = document.getElementById('hero-motion-toggle');
+      const credit = document.getElementById('hero-video-credit');
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+      const saveData = !!(navigator.connection && navigator.connection.saveData);
+      let userPaused = false;
+      let visible = true;
+      function sync() {
+        const paused = video.paused;
+        toggle.setAttribute('aria-pressed', String(paused));
+        toggle.setAttribute('aria-label', paused ? 'Play background video' : 'Pause background video');
+        toggle.innerHTML = paused ? '▶ <span>Play video</span>' : '❚❚ <span>Pause video</span>';
+      }
+      function fallback() {
+        video.pause();
+        video.classList.remove('is-ready');
+        toggle.hidden = true;
+        credit.hidden = true;
+      }
+      function startVideo() {
+        if (reduced.matches || saveData || userPaused || !visible) return;
+        if (!video.getAttribute('src')) video.src = video.dataset.src;
+        video.muted = true;
+        video.play().catch(fallback);
+      }
+      video.addEventListener('playing', () => {
+        video.classList.add('is-ready');
+        toggle.hidden = false;
+        credit.hidden = false;
+        sync();
+      });
+      video.addEventListener('pause', sync);
+      video.addEventListener('error', fallback);
+      toggle.addEventListener('click', () => {
+        userPaused = !video.paused;
+        if (userPaused) video.pause(); else startVideo();
+        sync();
+      });
+      if ('IntersectionObserver' in window) {
+        new IntersectionObserver(entries => {
+          visible = entries[0].isIntersecting;
+          if (visible) startVideo(); else video.pause();
+        }, {threshold: .05}).observe(document.querySelector('header.parallax-section'));
+      } else startVideo();
+      reduced.addEventListener('change', () => reduced.matches ? fallback() : startVideo());
     })();
   </script>
 </body>
