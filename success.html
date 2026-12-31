@@ -1,31 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Submission Successful</title>
-    <link rel="stylesheet" href="styles.css"> <!-- Link your styles -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Thank You | Lurie Estates</title>
+  <link rel="icon" type="image/x-icon" href="static/favicon.ico">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="static/style.css">
+  <style>
+    .confirmation-page{min-height:100svh;display:grid;place-items:center;padding:1.5rem}
+    .confirmation-panel{max-width:660px;width:100%;border:1px solid rgba(243,221,146,.2);border-radius:30px;background:linear-gradient(145deg,rgba(255,255,255,.08),rgba(255,255,255,.025)),rgba(20,24,27,.77);box-shadow:0 24px 80px #0005;text-align:center;padding:clamp(2rem,6vw,4rem)}
+    .confirmation-logo{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;margin:0 auto 1.7rem}
+    .confirmation-logo img{filter:url("static/logo-filter.svg#remove-black");max-height:37px;width:auto}
+    .confirmation-icon{display:grid;place-items:center;width:64px;height:64px;border:1px solid var(--le-gold);border-radius:50%;color:var(--le-gold);font-size:2rem;margin:0 auto 1.2rem}
+    .confirmation-panel h1{font:400 clamp(2.4rem,6vw,3.7rem)/1.06 "Times New Roman",Times,serif;color:var(--le-text);margin:.7rem 0 1rem}
+    .confirmation-panel p{color:var(--le-muted);font-size:1.05rem;line-height:1.65;margin:0 auto 1.7rem;max-width:45ch}
+    .confirmation-panel .btn{background:var(--le-gold);color:#181715;border:0;border-radius:999px;font-weight:700;padding:.85rem 1.5rem}
+    .confirmation-panel .btn:hover{background:#fff0ba}
+    .confirmation-secondary{display:block;margin-top:1.25rem;color:var(--le-gold);font-size:.87rem}
+  </style>
 </head>
 <body>
-    <div class="container">
-        <h2>Thank You, <span id="name"></span>!</h2>
-        <p>Your message has been received. Here’s a copy of what you submitted:</p>
-        <div class="receipt">
-            <p><strong>Email:</strong> <span id="email"></span></p>
-            <p><strong>Subject:</strong> <span id="subject"></span></p>
-            <p><strong>Message:</strong></p>
-            <p id="message"></p>
-        </div>
-        <a href="/" class="btn">Return to Home</a>
+  <main class="confirmation-page">
+    <div class="confirmation-panel">
+      <a href="/" class="confirmation-logo" aria-label="Lurie Estates home"><img src="static/lurie_estates_logo.PNG" alt=""><img src="static/lurie_estates_logo_text.PNG" alt="Lurie Estates"></a>
+      <div class="confirmation-icon" aria-hidden="true">✓</div>
+      <span class="section-eyebrow">Message received</span>
+      <h1>Thank you for your message!</h1>
+      <p>We appreciate you reaching out to Lurie Estates. Our team will be in touch as soon as possible. In the meantime, feel free to explore our homes and guest resources.</p>
+      <a href="/" class="btn">Return to homepage ↗</a>
+      <a href="/#properties" class="confirmation-secondary">Explore our properties</a>
     </div>
-
-    <script>
-        // Get URL parameters
-        const params = new URLSearchParams(window.location.search);
-        document.getElementById("name").innerText = params.get("name") || "Guest";
-        document.getElementById("email").innerText = params.get("email") || "N/A";
-        document.getElementById("subject").innerText = params.get("subject") || "No Subject";
-        document.getElementById("message").innerText = params.get("message") || "No Message";
-    </script>
+  </main>
 </body>
 </html>
