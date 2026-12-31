@@ -112,7 +112,7 @@
       <div class="contact-form-panel">
         <h2>Send us a message</h2>
         <p>Tell us a little about what you're looking for, and we'll be happy to help.</p>
-        <form name="contact" action="https://script.google.com/macros/s/AKfycbxJa1fyDHv6t5bV86_Y_pJLsrjV6Cqi0yhWxkXLy0Hl4jAmJGMIMCtEwG9aNkwpDsL2Gg/exec" method="POST">
+        <form name="contact" action="/.netlify/functions/contact-submit" method="POST">
           <input type="hidden" name="form-name" value="contact">
           <div class="mb-3"><label for="name" class="form-label">Your name</label><input type="text" id="name" name="name" class="form-control" placeholder="Full name" autocomplete="name" required></div>
           <div class="mb-3"><label for="email" class="form-label">Email address</label><input type="email" id="email" name="email" class="form-control" placeholder="you@example.com" autocomplete="email" required></div>
@@ -140,5 +140,11 @@
 
   <!-- Bootstrap Bundle JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    (()=>{const form=document.querySelector('form[name="contact"]'),button=form.querySelector('button[type="submit"]'),original=button.innerHTML;
+      form.addEventListener('submit',()=>{button.disabled=true;button.textContent='Sending message…';form.setAttribute('aria-busy','true');});
+      window.addEventListener('pageshow',()=>{button.disabled=false;button.innerHTML=original;form.removeAttribute('aria-busy');});
+    })();
+  </script>
 </body>
 </html>
