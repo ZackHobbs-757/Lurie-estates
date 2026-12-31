@@ -24,6 +24,7 @@
     #max .executive-stat { display: flex; flex-direction: column; gap: .25rem; padding: 1rem; background: rgba(255,255,255,.035); border: 1px solid rgba(255,255,255,.12); border-radius: 16px; }
     #max .executive-stat strong { color: var(--le-gold); font-family: "Times New Roman", Times, serif; font-weight: 400; font-size: clamp(1.9rem, 4vw, 2.85rem); line-height: 1; }
     #max .executive-stat span { font-size: .88rem; color: var(--le-muted); line-height: 1.4; }
+    #max .executive-company-note { color: var(--le-muted); font-size: .84rem; margin: -1rem 0 1.65rem; }
     #max .executive-copy { max-width: 78ch; }
     #max .executive-copy p { color: var(--le-text); font-size: 1.05rem; line-height: 1.8; margin: 0 0 1.1rem; }
     #max .executive-contact { display: inline-flex; gap: .8rem; align-items: center; color: var(--le-gold); text-decoration: none; font-weight: 600; border-bottom: 1px solid currentColor; padding-bottom: .2rem; margin-top: .2rem; }
@@ -92,14 +93,16 @@
           <h2 id="max-name">Max Lurie</h2>
           <p class="executive-role">Founder &amp; Chief Executive Officer</p>
         </header>
-        <div class="executive-metrics" aria-label="Company portfolio and investment figures">
-          <div class="executive-stat"><strong>$5M</strong><span>Assets under management</span></div>
-          <div class="executive-stat"><strong>$1.4M</strong><span>Real estate equity held</span></div>
-          <div class="executive-stat"><strong>$250K</strong><span>Hedge fund managed</span></div>
+        <h3 class="executive-kicker" id="company-metrics-heading">Lurie Estates at a glance</h3>
+        <div class="executive-metrics" aria-labelledby="company-metrics-heading">
+          <div class="executive-stat"><strong>$5M</strong><span>Company assets under management</span></div>
+          <div class="executive-stat"><strong>$1.4M</strong><span>Real estate equity held by Lurie Estates</span></div>
+          <div class="executive-stat"><strong>$250K</strong><span>Hedge fund managed by Lurie Estates</span></div>
         </div>
+        <p class="executive-company-note">These figures reflect Lurie Estates' business operations, not Max Lurie's personal holdings.</p>
         <div class="executive-copy">
           <p>Max Lurie is the Founder and Chief Executive Officer of Lurie Estates, a growing real estate investment and management company. What began with the acquisition of a single investment property has evolved into a portfolio spanning multiple Texas markets.</p>
-          <p>Under his leadership, Lurie Estates manages approximately $5 million in assets and holds $1.4 million in real estate equity. Max also manages a $250,000 hedge fund. He oversees the company's strategic direction, property acquisitions, investment decisions and portfolio growth, with a focus on disciplined expansion, operational excellence and long-term value creation.</p>
+          <p>Under Max's leadership, Lurie Estates manages approximately $5 million in assets, holds $1.4 million in real estate equity, and manages a $250,000 hedge fund. In his capacity as CEO, Max oversees the company's strategic direction, property acquisitions, investment strategy and portfolio growth, with a focus on disciplined expansion, operational excellence and long-term value creation.</p>
           <p>Beyond real estate, Max is active in the investment and digital asset communities and supports emerging businesses and startups across the United States as an angel investor. He is also involved in the Jewish community at Texas A&amp;M. As Lurie Estates continues to expand, his priority remains building a sustainable business that delivers exceptional experiences for guests and lasting value across its portfolio.</p>
         </div>
         <a class="executive-contact" href="mailto:max@lurieestates.com">Contact Max <span aria-hidden="true">↗</span></a>
