@@ -534,3 +534,44 @@ header.parallax-section .bg-layer { background-color: #15191c; }
 .team-profile-contact:hover,.team-profile-contact:focus-visible { color:var(--le-text); }
 @media(max-width:767px) { .team-profile-panel { grid-template-columns:1fr; align-items:start; } .team-profile-portrait { max-width:250px; width:100%; margin:0 auto; } }
 @media(max-width:575px) { .team-profile-panel { border-radius:22px; } }
+
+/* An elegant, subtly moving coastal atmosphere outside the hero. */
+body { isolation:isolate; position:relative; background: #15191c; }
+body::before { content:""; position:fixed; z-index:-1; inset:0; pointer-events:none; background:radial-gradient(ellipse at 12% 22%, rgba(38,93,97,.22), transparent 48%),radial-gradient(ellipse at 85% 76%, rgba(174,134,66,.14), transparent 49%),radial-gradient(ellipse at 62% 15%, rgba(21,57,75,.18), transparent 54%),#15191c; background-size:160% 160%; animation: coastal-ambience 32s ease-in-out infinite alternate; }
+@keyframes coastal-ambience { 0% { background-position:0% 0%; } 100% { background-position:100% 100%; } }
+@media(prefers-reduced-motion:reduce) { body::before { animation:none; } }
+.guide-card,.faq-list details { backdrop-filter:blur(9px); }
+.profile-contact-links { display:flex; align-items:center; flex-wrap:wrap; gap:1.15rem; }
+.profile-linkedin { color:var(--le-gold); text-decoration:none; font-size:.95rem; font-weight:600; display:inline-flex; align-items:center; gap:.4rem; padding:.52rem .85rem; border:1px solid rgba(243,221,146,.38); border-radius:999px; }
+.profile-linkedin:hover,.profile-linkedin:focus-visible { background:rgba(243,221,146,.12); color:var(--le-gold); }
+.contact-page { padding:clamp(2.2rem,6vw,5rem) 0 4rem; }
+.contact-intro { max-width:700px; margin:0 auto 2.4rem; }
+.contact-intro h1 { font:400 clamp(2.8rem,6vw,4.5rem)/1.06 "Times New Roman",Times,serif; color:var(--le-text); margin:.6rem 0; }
+.contact-intro p { color:var(--le-muted); font-size:1.1rem; line-height:1.65; }
+.contact-layout { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.55fr); gap:1.2rem; max-width:1080px; margin:0 auto; }
+.contact-options { display:grid; gap:1rem; }
+.contact-option,.contact-form-panel { background:linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.025)),rgba(24,29,32,.81); border:1px solid rgba(243,221,146,.16); border-radius:22px; box-shadow:0 16px 42px #0003; padding:clamp(1.2rem,3vw,2rem); }
+.contact-kicker { display:block; color:var(--le-gold); font-size:.72rem; font-weight:700; text-transform:uppercase; letter-spacing:.12em; margin-bottom:.55rem; }
+.contact-option h2,.contact-form-panel h2 { color:var(--le-text); font-size:1.35rem; margin:0 0 .55rem; }
+.contact-option p,.contact-form-panel>p { color:var(--le-muted); line-height:1.65; margin-bottom:.85rem; }
+.contact-option a { color:var(--le-gold); font-weight:650; overflow-wrap:anywhere; }
+.contact-resource-links { display:grid; gap:.4rem; }
+.contact-form-panel .form-label { color:var(--le-text); font-weight:650; }
+.contact-form-panel .form-control { border:1px solid rgba(255,255,255,.19); background:rgba(0,0,0,.17); color:var(--le-text); border-radius:12px; padding:.8rem .9rem; }
+.contact-form-panel .form-control::placeholder { color:#a7adb1; }
+.contact-form-panel .form-control:focus { border-color:var(--le-gold); box-shadow:0 0 0 .2rem rgba(243,221,146,.12); }
+.contact-form-note { font-size:.81rem; line-height:1.5; color:var(--le-muted); }
+.contact-form-panel .btn { min-height:48px; background:var(--le-gold); border-color:var(--le-gold); color:#17191b; font-weight:700; border-radius:999px; }
+.site-footer { border-top:1px solid rgba(243,221,146,.14); background:rgba(12,16,18,.91); color:var(--le-text); text-align:left; padding:clamp(2rem,5vw,3.5rem) 0 1rem; }
+.site-footer a { color:var(--le-muted); display:block; text-decoration:none; line-height:1.5; margin:.32rem 0; overflow-wrap:anywhere; }
+.site-footer a:hover,.site-footer a:focus-visible { color:var(--le-gold); }
+.footer-grid { display:grid; grid-template-columns:1.4fr 1fr 1fr 1.2fr; gap:clamp(1rem,3vw,2.4rem); }
+.site-footer .footer-wordmark { font:400 2rem/1.14 "Times New Roman",Times,serif; color:var(--le-gold); margin:0 0 .75rem; }
+.site-footer h2 { font-size:.8rem; color:var(--le-gold); letter-spacing:.11em; text-transform:uppercase; font-weight:700; margin:0 0 .65rem; }
+.site-footer p { color:var(--le-muted); margin:.5rem 0; line-height:1.6; }
+.footer-markets { font-size:.8rem; color:#a4b5b8; }
+.site-footer .footer-email,.site-footer .footer-inquiry { color:var(--le-gold); font-weight:650; }
+.footer-bottom { margin-top:2rem; padding-top:1rem; border-top:1px solid rgba(255,255,255,.12); display:flex; justify-content:space-between; gap:.5rem; color:#a7adb1; font-size:.79rem; }
+@media(max-width:991px) { .footer-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:767px) { .contact-page { padding:2rem .9rem 3rem; } .contact-layout { grid-template-columns:1fr; } .contact-form-panel { grid-row:1; } }
+@media(max-width:575px) { .footer-grid { gap:1.6rem .9rem; } .footer-brand { grid-column:1/-1; } .footer-bottom { flex-wrap:wrap; } }
